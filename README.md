@@ -58,3 +58,5 @@ This is an academic project intended for use in a controlled environment. Detect
 ## Contributors
 
 Add contributor names and responsibilities here.
+
+# mini_project welcome
